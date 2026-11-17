@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Three.js camera preview of the campus parcel desk." />
+    <link rel="icon" href="data:," />
+    <title>The Last Parcel</title>
+  </head>
+  <body>
+    <main class="studio">
+      <header class="masthead">
+        <div>
+          <p class="location">Campus parcel desk</p>
+          <h1>The Last Parcel</h1>
+        </div>
+        <span class="format" title="Frame aspect ratio">16:9</span>
+      </header>
+      <div class="viewport" id="viewport">
+        <p class="render-status" id="render-status" role="status">Loading 3D scene…</p>
+      </div>
+      <div class="camera-panel" role="group" aria-label="Camera views">
+        <button type="button" data-camera="wide" aria-pressed="true" aria-keyshortcuts="1">
+          <span>Wide shot</span><kbd aria-hidden="true">1</kbd>
+        </button>
+        <button type="button" data-camera="nila" aria-pressed="false" aria-keyshortcuts="2">
+          <span>Nila close-up</span><kbd aria-hidden="true">2</kbd>
+        </button>
+        <button type="button" data-camera="locker" aria-pressed="false" aria-keyshortcuts="3">
+          <span>Locker close-up</span><kbd aria-hidden="true">3</kbd>
+        </button>
+        <span class="visually-hidden" id="camera-status" role="status"></span>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
